@@ -1,0 +1,111 @@
+# =========================
+# Dependencies
+# =========================
+node_modules/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# Logs
+# =========================
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Runtime data
+# =========================
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# =========================
+# Coverage directory
+# =========================
+coverage/
+
+# =========================
+# Build folders
+# =========================
+dist/
+build/
+.next/
+out/
+
+# =========================
+# Cache
+# =========================
+.cache/
+.parcel-cache/
+
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+
+# =========================
+# Discord bot session/cache
+# =========================
+sessions/
+cache/
+
+# =========================
+# Uploads
+# =========================
+uploads/
+
+# =========================
+# Railway / Vercel
+# =========================
+.vercel
+.railway
+
+# =========================
+# Optional databases
+# =========================
+*.sqlite
+*.db
+
+# =========================
+# Mac hidden files
+# =========================
+.AppleDouble
+.LSOverride
+
+# =========================
+# Linux hidden files
+# =========================
+*~
+
+# =========================
+# dotenvx
+# =========================
+.env.keys
